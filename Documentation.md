@@ -1,2 +1,2 @@
 * [Client](https://github.com/sabiyoung/Netflix-App/wiki/Client)
-* server
+* [Server](https://github.com/sabiyoung/Netflix-App/wiki/API)
